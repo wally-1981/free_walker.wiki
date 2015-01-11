@@ -1,7 +1,7 @@
 ### REST API Specification
 
-##### PlatformService @Path("/service/platform")
-PlatformService provides fundamental data management for infrastructure level.
+#### PlatformService @Path("/service/platform")
+PlatformService provides fundamental data management service. The data managed by this service include data for agency, city, province, country, hotel, traffic, resort, etc.
 ***
 ###### @Path("/introspection/")
 Retrieve all introspection for all services, including PlatformService, ItineraryService as well as ProductService.
