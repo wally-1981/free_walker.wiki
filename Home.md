@@ -57,7 +57,7 @@ TBD
 ***
 ###### @GET
 ###### @Path("/agencies/{agencyId}/")
-TBD
+Retrieve the agency given with the agency identifier.
 ***
 @Path("/countries/{countryId}/")
 @Path("/countries/")
