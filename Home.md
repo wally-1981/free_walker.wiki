@@ -2,7 +2,7 @@
 #### PlatformService @Path("/service/platform")
 PlatformService provides fundamental data management capability. The data managed by this service include data for agency, city, province, country, hotel, traffic, resort, etc. The API consumer can add agency, associate agency locations for sending or receiving tourists, etc.
 
-Typically, this service should be consumed by the system admin page only with authorized administrative account.
+Typically, this service should be consumed by the system admin page with authorized administrative account only.
 ***
 ###### @Path("/introspection/")
 Retrieve all introspection for all services, including PlatformService, ItineraryService as well as ProductService.
