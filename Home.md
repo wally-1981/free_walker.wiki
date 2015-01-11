@@ -13,7 +13,11 @@ This service supports consuming and producing data in below listed MIME type:
 </ul>
 ***
 ###### @Path("/introspection/")
-Retrieve all introspection for all services, including PlatformService, ItineraryService as well as ProductService.
+Retrieve introspection data for all services, including PlatformService,
+ItineraryService as well as ProductService.
+
+The introspection data include key, static value as well as payload
+sample for consumer references.
 ***
 ###### @Path("/tags/top/{n}/")
 Retrieve the top n popular tags for travel product and .
