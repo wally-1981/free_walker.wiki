@@ -1,26 +1,36 @@
-## REST API Specification
+### REST API Specification
 
-### PlatformService@Path("/service/platform")
-
-### @Path("/introspection/")
+##### PlatformService @Path("/service/platform")
+PlatformService provides fundamental data management for infrastructure level.
+***
+###### @Path("/introspection/")
 Retrieve all introspection for all services, including PlatformService, ItineraryService as well as ProductService.
-### @Path("/tags/top/{n}/")
+***
+###### @Path("/tags/top/{n}/")
 TBD
-### @Path("/agencies/")
+***
+###### @Path("/agencies/")
 TBD
-### @Path("/agencies/{agencyId}/")
+***
+###### @Path("/agencies/{agencyId}/")
 TBD
-### @Path("/agencies/{agencyId}/locations/send/{locationId}/")
+***
+###### @Path("/agencies/{agencyId}/locations/send/{locationId}/")
 TBD
-### @Path("/agencies/{agencyId}/locations/send/{locationId}/")
+***
+###### @Path("/agencies/{agencyId}/locations/send/{locationId}/")
 TBD
-### @Path("/agencies/{agencyId}/locations/recv/{locationId}/")
+***
+###### @Path("/agencies/{agencyId}/locations/recv/{locationId}/")
 TBD
-### @Path("/agencies/{agencyId}/locations/recv/{locationId}/")
+***
+###### @Path("/agencies/{agencyId}/locations/recv/{locationId}/")
 TBD
-### @Path("/agencies/{agencyId}/locations/")
+***
+###### @Path("/agencies/{agencyId}/locations/")
 TBD
-### @Path("/agencies/{agencyId}/")
+***
+###### @Path("/agencies/{agencyId}/")
 TBD
 ***
 @Path("/countries/{countryId}/")
