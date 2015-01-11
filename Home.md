@@ -33,7 +33,7 @@ Add agency given in the post body. Specify the query parameter
 ***
 ###### @GET
 ###### @Path("/agencies/{agencyId}/")
-TBD
+Retrieve the agency given with the agency identifier.
 ***
 ###### @GET
 ###### @Path("/agencies/{agencyId}/locations/send/{locationId}/")
@@ -55,9 +55,9 @@ TBD
 ###### @Path("/agencies/{agencyId}/locations/")
 TBD
 ***
-###### @GET
+###### @DELETE
 ###### @Path("/agencies/{agencyId}/")
-Retrieve the agency given with the agency identifier.
+TBD
 ***
 @Path("/countries/{countryId}/")
 @Path("/countries/")
