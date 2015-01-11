@@ -12,6 +12,7 @@ This service supports consuming and producing data in below listed MIME type:
 <li>application/json
 </ul>
 ***
+###### @GET
 ###### @Path("/introspection/")
 Retrieve introspection data for all services, including PlatformService,
 ItineraryService as well as ProductService.
@@ -19,30 +20,42 @@ ItineraryService as well as ProductService.
 The introspection data include key, static value as well as payload
 sample for consumer references.
 ***
+###### @GET
 ###### @Path("/tags/top/{n}/")
-Retrieve the top n popular tags for travel product and .
+Retrieve the top n most popular tags for travel proposals and products.
 ***
+###### @POST
 ###### @Path("/agencies/")
-TBD
+<b>POST</b>
+
+Add agency given in the post body. Specify the query parameter
+<i>batch=true</i> to add multiple agencies.
 ***
+###### @GET
 ###### @Path("/agencies/{agencyId}/")
 TBD
 ***
+###### @GET
 ###### @Path("/agencies/{agencyId}/locations/send/{locationId}/")
 TBD
 ***
+###### @GET
 ###### @Path("/agencies/{agencyId}/locations/send/{locationId}/")
 TBD
 ***
+###### @GET
 ###### @Path("/agencies/{agencyId}/locations/recv/{locationId}/")
 TBD
 ***
+###### @GET
 ###### @Path("/agencies/{agencyId}/locations/recv/{locationId}/")
 TBD
 ***
+###### @GET
 ###### @Path("/agencies/{agencyId}/locations/")
 TBD
 ***
+###### @GET
 ###### @Path("/agencies/{agencyId}/")
 TBD
 ***
