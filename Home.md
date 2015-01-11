@@ -1,6 +1,5 @@
 ### REST API Specification
 ####PlatformService@Path("/service/platform")
-
 <b>PlatformService</b> provides fundamental data management capabilities. The
 data managed by this service include data for agency, city, hotel, traffic,
 resort, etc. The API consumers can add agency, associate agency locations for
@@ -70,8 +69,8 @@ TBD
 @Path("/flights/{flightId}/")
 @Path("/trains/{trainId}/")
 ***
-#### ItineraryService @Path("/service/itinerary")
+####ItineraryService@Path("/service/itinerary")
 ItineraryService provides XXX.
 ***
-#### ProductService @Path("/service/product")
+####ProductService@Path("/service/product")
 ProductService provides XXX.
