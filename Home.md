@@ -1,5 +1,5 @@
 ### REST API Specification
-####PlatformService @Path("/service/platform")
+####PlatformService@Path("/service/platform")
 
 <b>PlatformService</b> provides fundamental data management capabilities. The
 data managed by this service include data for agency, city, hotel, traffic,
