@@ -1,14 +1,22 @@
 ### REST API Specification
-#### PlatformService @Path("/service/platform")
-PlatformService provides fundamental data management capability. The data managed by this service include data for agency, city, province, country, hotel, traffic, resort, etc. The API consumer can add agency, associate agency locations for sending or receiving tourists, etc.
+####PlatformService @Path("/service/platform")
 
-Typically, this service should be consumed by the system admin page with authorized administrative account only.
+<b>PlatformService</b> provides fundamental data management capabilities. The
+data managed by this service include data for agency, city, hotel, traffic,
+resort, etc. The API consumers can add agency, associate agency locations for
+sending or receiving tourists, retrive hotel or resort, etc. Typically, this
+service will be consumed by the user interface for system administration.
+
+This service supports consuming and producing data in below listed MIME type:
+<ul>
+<li>application/json
+</ul>
 ***
 ###### @Path("/introspection/")
 Retrieve all introspection for all services, including PlatformService, ItineraryService as well as ProductService.
 ***
 ###### @Path("/tags/top/{n}/")
-TBD
+Retrieve the top n popular tags for travel product and .
 ***
 ###### @Path("/agencies/")
 TBD
